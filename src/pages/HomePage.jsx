@@ -1,0 +1,7 @@
+// src/pages/HomePage.jsx
+import React from 'react';
+import HomeView from '../components/views/HomeView';
+
+export default function HomePage() {
+  return <HomeView />;
+}
